@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Archived — Consolidated into [`Jackxiaozhiren/veristack`](https://github.com/Jackxiaozhiren/veristack)**
+> AutoRate has been merged into **Veristack** as the Stage 3 (`Conformal Certification Gate`) engine, including covariate-shift weighted conformal calibration. Please visit the new repository for active updates and benchmarks.
+
 # autorate
 
 [![autorate gate](.github/badges/autorate-badge.svg)](.github/badges/autorate-badge.json)
